@@ -6,9 +6,7 @@ on:
   pull_request:
     branches: [ main, master ]
   workflow_dispatch:
-  schedule:
-    - cron: '*/2 * * * *'  # Run every 2 minutes for monitoring
-
+ 
 jobs:
   build:
     runs-on: ${{ matrix.os }}
